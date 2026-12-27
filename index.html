@@ -1,0 +1,142 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Andrea Paz Aguirre Muga · Portafolio</title><meta name="claude:search" content="Portafolio web de diseño, marketing digital y contenido. Muestra proyectos por secciones: marketing, arte e ilustración, portadas, branding, UX/UI y cultura. Fondo azul marino y beige.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/300.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/400.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/600.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/poppins@5/700.css">
+<style>
+:root{--navy:#060d24;--blue:#2f6fb5;--sky:#8fb8e6;--beige:#f4ecda;--ink:#0d1833}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--beige);color:var(--ink);line-height:1.6}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:9;background:rgba(6,13,36,.95);color:var(--beige)}
+nav .wrap{display:flex;gap:22px;align-items:center;height:58px;overflow-x:auto;white-space:nowrap;font-size:14px}
+nav b{margin-right:auto;font-weight:700}nav a:hover{color:var(--sky)}
+.hero{background:var(--navy);color:var(--beige);padding:110px 0 120px;background-image:linear-gradient(rgba(143,184,230,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(143,184,230,.07) 1px,transparent 1px);background-size:44px 44px}
+.hero small{color:var(--sky);letter-spacing:.3em;font-size:12px}
+.hero h1{font-size:clamp(40px,8vw,92px);line-height:1.02;margin:0 0 18px;text-transform:uppercase}
+.hero .line{width:220px;height:3px;background:var(--blue);margin:26px 0;position:relative}
+.hero .line::after{content:"";position:absolute;right:-6px;top:-5px;width:13px;height:13px;border-radius:50%;background:var(--beige)}
+.hero p{font-size:clamp(16px,2.2vw,21px);font-weight:300}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:13px 26px;border-radius:40px;font-weight:600;font-size:14px;margin-top:28px;margin-right:10px}
+.btn.ghost{background:transparent;border:1.5px solid var(--beige);color:var(--beige)}
+section{padding:90px 0;scroll-margin-top:58px}
+.sh{margin-bottom:42px}.sh span{color:var(--blue);font-weight:700;font-size:13px;letter-spacing:.2em}
+.sh h2{font-size:clamp(30px,4.5vw,46px);line-height:1.15}.sh p{max-width:560px;opacity:.75}
+.dark{background:var(--navy);color:var(--beige)}.dark .sh span{color:var(--sky)}
+.alt{background:#fffaf0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px}
+.grid.duo{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}#editorial .grid{grid-template-columns:repeat(auto-fill,minmax(300px,520px))}
+.grid.wide .card{grid-column:1/-1;display:grid;grid-template-columns:1.4fr 1fr;align-items:center}
+.card{background:#fff;color:var(--ink);border-radius:18px;overflow:hidden;box-shadow:0 8px 28px rgba(6,13,36,.10);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(6,13,36,.2)}
+figure{aspect-ratio:832/582;overflow:hidden}figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.card:hover figure img{transform:scale(1.04)}
+.info{padding:20px 22px 24px}.tag{color:var(--blue);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+h3{font-size:21px;margin:4px 0 6px}.info p:not(.tag){font-size:14px;opacity:.8}.more{display:block;margin-top:12px;font-size:13px;font-weight:600;color:var(--blue)}
+.feature{display:grid;grid-template-columns:1.5fr 1fr;gap:36px;align-items:center;margin-bottom:40px}
+.shots img{border-radius:14px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.ftxt h3{font-size:30px}.dark .ftxt .tag{color:var(--sky)}
+.about{display:grid;grid-template-columns:300px 1fr;gap:50px;align-items:start}
+.face{width:100%;object-fit:cover;object-position:center;aspect-ratio:1;border-radius:50%;border:8px solid #fff;box-shadow:0 14px 40px rgba(6,13,36,.18)}
+.lead{font-size:22px;font-weight:600;line-height:1.45;margin-bottom:12px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:30px}h4{color:var(--blue);margin-bottom:8px}
+ul{list-style:none}.cols li{font-size:14px;margin-bottom:8px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips li{border:1.5px solid var(--blue);border-radius:30px;padding:5px 14px;margin:0}
+footer{background:var(--navy);color:var(--beige);text-align:center;padding:90px 24px 60px}footer h2{font-size:clamp(28px,4.5vw,44px)}
+footer small{display:block;margin-top:60px;opacity:.55}
+@media(min-width:781px){#ilustracion .grid{grid-template-columns:1fr 1fr}#ilustracion figure{aspect-ratio:16/10}}
+@media(max-width:780px){.feature,.about,.cols,.grid.wide .card{grid-template-columns:1fr}.grid,#editorial .grid{grid-template-columns:1fr}.face{max-width:220px}nav b{display:none}section{padding:64px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.hero,footer,section.dark{background-image:url(img/tex_claro.webp);background-size:1100px auto}
+section:not(.dark){background-image:url(img/tex_oscuro.webp);background-size:1100px auto}
+@media(max-width:780px){.hero,footer,section{background-size:700px auto!important}}
+.art{columns:4 220px;column-gap:14px}
+.art a{display:block;break-inside:avoid;margin:0 0 14px;border-radius:12px;overflow:hidden;background:#111a33}
+.art img{display:block;width:100%;height:auto;transition:transform .35s}
+.art a:hover img{transform:scale(1.04)}
+.art-more{margin:14px 0 56px}.art-more a{color:#8fb8e6;font-weight:600}
+.sub-h{margin:0 0 22px;font-size:1.4rem;color:#f4ecda}
+@media(max-width:520px){.art{columns:2;column-gap:10px}.art a{margin-bottom:10px}}
+</style></head><body>
+<nav><div class="wrap"><b>Andrea Aguirre</b><a href="#sobre-mi">Sobre mí</a><a href="#marketing">Marketing</a><a href="#ilustracion">Arte e ilustración</a><a href="#portadas">Portadas</a><a href="#branding">Branding</a><a href="#uxui">UX/UI</a><a href="#editorial">Afiches</a><a href="#musica">Música y cultura</a><a href="#contacto">Contacto</a></div></nav>
+<div class="hero"><div class="wrap"><h1>Andrea Paz<br>Aguirre Muga</h1><div class="line"></div><p>Diseño · Marketing digital · Meta Ads · Contenido<br>Santiago, Chile</p><a class="btn" href="#marketing">Ver trabajos</a><a class="btn ghost" href="#ilustracion">Ver ilustraciones</a><a class="btn ghost" href="#contacto">Contacto</a></div></div>
+<section id="sobre-mi" class=""><div class="wrap"><header class="sh"><span>01</span><h2>Sobre mí</h2><p></p></header><div class="about"><img class="face" src="img/andrea.jpg" alt="Andrea Paz Aguirre Muga"><div>
+<p class="lead">Diseñadora en Comunicación Visual (UTEM) con 5 años en marketing digital, contenido y redes sociales.</p>
+<p>Gestiono campañas de Meta Ads y produzco Reels y TikTok de principio a fin. Combino criterio de diseño con experiencia comercial.</p>
+<div class="cols"><div><h4>Experiencia</h4><ul><li><b>Akali</b> · Meta Ads y contenido (desde 2026)</li><li><b>Nativa</b> · Ejecutiva de cuentas y diseñadora, cliente Novandino Litio</li><li><b>Experimento Jazz</b></li><li><b>Freelance</b> · AISLES y Doorwin</li></ul></div>
+<div><h4>Herramientas</h4><ul class="chips"><li>Illustrator</li><li>Photoshop</li><li>Premiere</li><li>After Effects</li><li>Meta Ads</li><li>IA aplicada</li></ul></div></div></div></div></div></section>
+<section id="marketing" class="dark"><div class="wrap"><header class="sh"><span>02</span><h2>Marketing y contenido</h2><p>Campañas, contenido y piezas para redes sociales.</p></header><div class="feature"><div class="shots"><img src="img/akali_01.jpg" alt="Akali: contenidos y videos" loading="lazy"><div class="two"><img src="img/akali_04.jpg" alt="Akali: portadas de reels" loading="lazy"><img src="img/akali_13.jpg" alt="Akali: videos para redes" loading="lazy"></div></div>
+<div class="ftxt"><p class="tag">Clínica estética · 2026</p><h3>Akali Clínica Estética</h3><p>Estrategia de Meta Ads, portadas de reels, gráficas de campaña y videos para redes sociales.</p>
+<a class="btn" href="https://www.behance.net/gallery/260449597/Akali-Clinica-Esttica-Contenido-video-y-Meta-Ads" target="_blank" rel="noopener">Ver proyecto completo ↗</a></div></div>
+<div class="grid"><a class="card " href="https://www.behance.net/gallery/260348871/Meta-Ads-contenido-y-diseno-Portafolio-2026" target="_blank" rel="noopener">
+<figure><img src="img/porta.jpg" alt="Meta Ads, contenido y diseño" loading="lazy"></figure>
+<div class="info"><p class="tag">Campañas · Contenido · Diseño</p><h3>Meta Ads y contenido</h3><p>Campañas y leads, Reels y TikTok, branding e IA aplicada.</p><span class="more">Ver en Behance ↗</span></div></a>
+<a class="card " href="https://www.behance.net/gallery/242441767/Promocion-Postgrado-UMCE" target="_blank" rel="noopener">
+<figure><img src="img/umce.jpg" alt="Postgrado UMCE" loading="lazy"></figure>
+<div class="info"><p class="tag">Campaña para redes</p><h3>Postgrado UMCE</h3><p>Gráficas de difusión de programas de postgrado.</p><span class="more">Ver en Behance ↗</span></div></a>
+<a class="card " href="https://www.behance.net/gallery/242442601/Prodefensa" target="_blank" rel="noopener">
+<figure><img src="img/prodef.jpg" alt="Prodefensa" loading="lazy"></figure>
+<div class="info"><p class="tag">Contenido para redes</p><h3>Prodefensa</h3><p>Piezas para Instagram de servicios de asesoría.</p><span class="more">Ver en Behance ↗</span></div></a></div></div></section>
+<section id="ilustracion" class="dark"><div class="wrap"><header class="sh"><span>03</span><h2>Arte e ilustración</h2><p>Dibujo digital y de línea: retratos, criaturas y composiciones propias.</p></header><div class="art">
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/866200611" target="_blank" rel="noopener"><img src="img/art_01.webp" width="677" height="677" alt="Retrato surrealista de línea blanca con raíces" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/921752395" target="_blank" rel="noopener"><img src="img/art_02.webp" width="900" height="900" alt="Criatura con cuernos, línea blanca sobre negro" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/866200639" target="_blank" rel="noopener"><img src="img/art_03.webp" width="677" height="677" alt="Perfil con filamentos" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/921750209" target="_blank" rel="noopener"><img src="img/art_04.webp" width="900" height="900" alt="Retrato masculino en blanco y negro" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/866200633" target="_blank" rel="noopener"><img src="img/art_05.webp" width="677" height="677" alt="Perfil de cabeza en línea blanca" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/866200635" target="_blank" rel="noopener"><img src="img/art_06.webp" width="677" height="677" alt="Máscara calavera" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/903236357" target="_blank" rel="noopener"><img src="img/art_07.webp" width="790" height="590" alt="Calavera de perfil" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/866200621" target="_blank" rel="noopener"><img src="img/art_08.webp" width="677" height="677" alt="Cabeza biomecánica de perfil" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/866200627" target="_blank" rel="noopener"><img src="img/art_09.webp" width="677" height="677" alt="Red orgánica en línea blanca" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/866200615" target="_blank" rel="noopener"><img src="img/art_10.webp" width="900" height="900" alt="Composición de rostros en línea" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/905266823" target="_blank" rel="noopener"><img src="img/art_11.webp" width="790" height="574" alt="Personaje tocando saxofón" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/921750213" target="_blank" rel="noopener"><img src="img/art_12.webp" width="900" height="900" alt="Ciudad de líneas verticales" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/866200625" target="_blank" rel="noopener"><img src="img/art_13.webp" width="677" height="677" alt="Perfiles entrelazados en una línea" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/866200631" target="_blank" rel="noopener"><img src="img/art_14.webp" width="677" height="677" alt="Patrón de líneas de contorno" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/866200643" target="_blank" rel="noopener"><img src="img/art_15.webp" width="677" height="677" alt="Laberinto de líneas" loading="lazy"></a>
+<a href="https://www.behance.net/gallery/153488051/Illustration/modules/866200619" target="_blank" rel="noopener"><img src="img/art_16.webp" width="900" height="900" alt="Intestino de máquina, composición tipográfica" loading="lazy"></a>
+</div>
+<p class="art-more"><a href="https://www.behance.net/gallery/153488051/Illustration" target="_blank" rel="noopener">Ver todas las ilustraciones en Behance ↗</a></p>
+<h3 class="sub-h">Lettering y tipografía</h3>
+<div class="grid duo"><a class="card" href="https://www.behance.net/gallery/236775849/Deathclutch" target="_blank" rel="noopener">
+<figure><img src="img/dc_logo.jpg" alt="Calavera y lettering de Deathclutch" loading="lazy"></figure>
+<div class="info"><p class="tag">Ilustración y lettering</p><h3>Deathclutch</h3><p>Calavera y logotipo gótico.</p><span class="more">Ver en Behance ↗</span></div></a><a class="card" href="https://www.behance.net/gallery/236775849/Deathclutch" target="_blank" rel="noopener">
+<figure><img src="img/dc_linea.jpg" alt="Calavera ilustrada en línea" loading="lazy"></figure>
+<div class="info"><p class="tag">Ilustración de línea</p><h3>Calavera · versión bordado</h3><p>La ilustración llevada a línea para bordar.</p><span class="more">Ver en Behance ↗</span></div></a><a class="card" href="https://www.behance.net/gallery/236775849/Deathclutch" target="_blank" rel="noopener">
+<figure><img src="img/dc_poleron.jpg" alt="Deathclutch en polerón" loading="lazy"></figure>
+<div class="info"><p class="tag">Aplicación en vestuario</p><h3>Polerones Deathclutch</h3><p>Logo e ilustración sobre prenda.</p><span class="more">Ver en Behance ↗</span></div></a><a class="card" href="https://www.behance.net/gallery/171040565/Claudio-Bertoni-Poemas-y-Diseno" target="_blank" rel="noopener">
+<figure><img src="img/bertoni_no.jpg" alt="Composición tipográfica para poemas de Claudio Bertoni" loading="lazy"></figure>
+<div class="info"><p class="tag">Composición tipográfica</p><h3>Poemas de Bertoni</h3><p>Letras convertidas en imagen.</p><span class="more">Ver en Behance ↗</span></div></a></div></div></section>
+<section id="portadas" class="alt"><div class="wrap"><header class="sh"><span>04</span><h2>Portadas para artistas</h2><p>Carátulas de música y portadas de libros.</p></header><div class="grid duo"><a class="card" href="https://www.behance.net/gallery/236780327/AISLES-BLUES-SKIES" target="_blank" rel="noopener">
+<figure><img src="img/blueskies_cd.jpg" alt="AISLES · Blue Skies" loading="lazy"></figure>
+<div class="info"><p class="tag">Carátula · Música</p><h3>AISLES · Blue Skies</h3><p>Arte de disco para la banda AISLES.</p><span class="more">Ver en Behance ↗</span></div></a><a class="card" href="https://www.behance.net/gallery/236885581/Libro-Una-tarde-con-Lucia" target="_blank" rel="noopener">
+<figure><img src="img/libro.jpg" alt="Una tarde con Lucía" loading="lazy"></figure>
+<div class="info"><p class="tag">Portada de libro</p><h3>Una tarde con Lucía</h3><p>Portada del libro de Mauricio Iturra.</p><span class="more">Ver en Behance ↗</span></div></a><a class="card" href="https://www.behance.net/gallery/171040565/Claudio-Bertoni-Poemas-y-Diseno" target="_blank" rel="noopener">
+<figure><img src="img/bertoni.jpg" alt="Claudio Bertoni" loading="lazy"></figure>
+<div class="info"><p class="tag">Portada de libro</p><h3>Claudio Bertoni</h3><p>Propuesta editorial sobre el poeta chileno.</p><span class="more">Ver en Behance ↗</span></div></a></div></div></section>
+<section id="branding" class=""><div class="wrap"><header class="sh"><span>05</span><h2>Branding</h2><p>Identidades para empresas, proyectos y marcas personales.</p></header><div class="grid"><a class="card " href="https://www.behance.net/gallery/248356319/STAFF-MODELS" target="_blank" rel="noopener">
+<figure><img src="img/staff.jpg" alt="Staff Models" loading="lazy"></figure>
+<div class="info"><p class="tag">Identidad de marca</p><h3>Staff Models</h3><p>Logotipo y aplicaciones en blanco y negro.</p><span class="more">Ver en Behance ↗</span></div></a><a class="card " href="https://www.behance.net/gallery/237733413/MHM-EMPRESAS" target="_blank" rel="noopener">
+<figure><img src="img/mhm.jpg" alt="MHM Empresas" loading="lazy"></figure>
+<div class="info"><p class="tag">Identidad de marca</p><h3>MHM Empresas</h3><p>Logotipo y aplicación corporativa.</p><span class="more">Ver en Behance ↗</span></div></a><a class="card " href="https://www.behance.net/gallery/248355277/Carlos-Guinez-Trainer" target="_blank" rel="noopener">
+<figure><img src="img/carlos.jpg" alt="Carlos Guiñez" loading="lazy"></figure>
+<div class="info"><p class="tag">Marca personal</p><h3>Carlos Guiñez</h3><p>Identidad para entrenador personal.</p><span class="more">Ver en Behance ↗</span></div></a><a class="card " href="https://www.behance.net/gallery/248130991/F-E-L-E-B-E-R-R-I-O-S" target="_blank" rel="noopener">
+<figure><img src="img/fele.jpg" alt="Fele Berrios" loading="lazy"></figure>
+<div class="info"><p class="tag">Marca personal</p><h3>Fele Berrios</h3><p>Identidad que une alimentación y entrenamiento.</p><span class="more">Ver en Behance ↗</span></div></a><a class="card " href="https://www.behance.net/gallery/247731443/RECSOS-reciclaje-sostenible" target="_blank" rel="noopener">
+<figure><img src="img/recsos.jpg" alt="RECSOS" loading="lazy"></figure>
+<div class="info"><p class="tag">Identidad de marca</p><h3>RECSOS</h3><p>Marca para reciclaje sostenible.</p><span class="more">Ver en Behance ↗</span></div></a><a class="card" href="https://www.behance.net/gallery/237732781/MHM-Corredores-de-seguros-Holding-MHM-empresas" target="_blank" rel="noopener">
+<figure><img src="img/corredores.jpg" alt="MHM Corredores de seguros" loading="lazy"></figure>
+<div class="info"><p class="tag">Identidad de marca</p><h3>MHM Corredores de seguros</h3><p>Aplicaciones de marca para corredora de seguros.</p><span class="more">Ver en Behance ↗</span></div></a><a class="card" href="https://www.behance.net/gallery/236780983/DOORWIN" target="_blank" rel="noopener">
+<figure><img src="img/doorwin.jpg" alt="Doorwin" loading="lazy"></figure>
+<div class="info"><p class="tag">Freelance · Identidad</p><h3>Doorwin</h3><p>Marca para sistemas de puertas europeas.</p><span class="more">Ver en Behance ↗</span></div></a></div></div></section>
+<section id="uxui" class="alt"><div class="wrap"><header class="sh"><span>06</span><h2>UX/UI</h2><p>Diseño centrado en las personas.</p></header><div class="grid wide"><a class="card " href="https://www.behance.net/gallery/238073861/MEMORA-proyecto-UXUI" target="_blank" rel="noopener">
+<figure><img src="img/memora.jpg" alt="Memora" loading="lazy"></figure>
+<div class="info"><p class="tag">Caso de estudio UX/UI</p><h3>Memora</h3><p>App de apoyo para cuidadores de personas con Alzheimer.</p><span class="more">Ver en Behance ↗</span></div></a></div></div></section>
+<section id="editorial" class="dark"><div class="wrap"><header class="sh"><span>07</span><h2>Afiches e infografías</h2><p>Afiches e información visual.</p></header><div class="grid"><a class="card" href="https://www.behance.net/gallery/167189507/Afiches-infografias" target="_blank" rel="noopener">
+<figure><img src="img/afiches.jpg" alt="Afiches e infografías" loading="lazy"></figure>
+<div class="info"><p class="tag">Información visual</p><h3>Afiches e infografías</h3><p>Afiche infográfico de antropología.</p><span class="more">Ver en Behance ↗</span></div></a></div></div></section><section id="musica" class="alt"><div class="wrap"><header class="sh"><span>08</span><h2>Música y cultura</h2><p>Afiches y gráfica para la escena cultural.</p></header><div class="grid"><a class="card" href="https://www.behance.net/gallery/170799839/Experimento-Jazz-Summer-Camp-2023" target="_blank" rel="noopener">
+<figure><img src="img/jazzcamp.jpg" alt="Summer Camp 2023" loading="lazy"></figure>
+<div class="info"><p class="tag">Experimento Jazz</p><h3>Summer Camp 2023</h3><p>Afiches para el campamento de jazz en Talagante.</p><span class="more">Ver en Behance ↗</span></div></a><a class="card" href="https://www.behance.net/gallery/170770735/Experimento-Jazz" target="_blank" rel="noopener">
+<figure><img src="img/jazz.jpg" alt="Experimento Jazz" loading="lazy"></figure>
+<div class="info"><p class="tag">Música</p><h3>Experimento Jazz</h3><p>Proyecto visual para Experimento Jazz.</p><span class="more">Ver en Behance ↗</span></div></a><a class="card " href="https://www.behance.net/gallery/242441673/Pase-Cultural" target="_blank" rel="noopener">
+<figure><img src="img/pase.jpg" alt="Pase Cultural" loading="lazy"></figure>
+<div class="info"><p class="tag">Collage y lettering</p><h3>Pase Cultural</h3><p>Gráfica con recortes, textura y color para activar el Pase Cultural.</p><span class="more">Ver en Behance ↗</span></div></a><a class="card " href="https://www.behance.net/gallery/242441045/Red-de-Espacios-Artisticos-Independientes-Araucania" target="_blank" rel="noopener">
+<figure><img src="img/red.jpg" alt="Red de Espacios Artísticos" loading="lazy"></figure>
+<div class="info"><p class="tag">Gráfica cultural</p><h3>Red de Espacios Artísticos</h3><p>Contenido para espacios artísticos independientes de la Araucanía.</p><span class="more">Ver en Behance ↗</span></div></a></div></div></section>
+<footer id="contacto"><h2>¿Trabajamos juntos?</h2><p>Disponible para proyectos freelance y jornada completa.</p><a class="btn" href="https://www.behance.net/Ann_Machine" target="_blank" rel="noopener">Escríbeme por Behance ↗</a><small>© 2026 Andrea Paz Aguirre Muga</small></footer>
+</body></html>
