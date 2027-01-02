@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ann Machine</title>
+<meta name="claude:search" content="Página de Ann Machine, marca personal y personaje cyborg. Muestra el film editorial en blanco y negro, la joya estrella en negro y plata girando en 360 grados y la identidad en movimiento. Un fondo animado de células, puntos de máquina, un anillo y una estrella acompaña todo el recorrido. Estilo editorial de moda, en grises, blanco y negro.">
+<meta name="description" content="Ann Machine: una estrella dibujada a mano que se volvió joya, personaje y marca.">
+<meta property="og:title" content="Ann Machine"><meta property="og:image" content="https://andrea189.github.io/ann-machine/img/negra_marfil.webp">
+<link rel="icon" href="img/icono.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap">
+<style>
+:root{--g:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:#0b0b0c;color:#f4f4f3;color-scheme:dark;font:400 18px/1.55 Jost,"Century Gothic",Futura,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%}a{color:inherit}
+h2{font-weight:300;font-size:clamp(38px,5.4vw,76px);line-height:1.04;text-wrap:balance}
+p{max-width:34em;text-wrap:pretty}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+nav{position:absolute;inset:0 0 auto;z-index:9;display:flex;align-items:center;gap:clamp(16px,2.4vw,34px);padding:0 var(--g);height:60px;color:#fff;font-size:17px}
+nav a{text-decoration:none;padding:12px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+nav a:first-child{margin-right:auto}nav a:first-child img{height:30px}
+.hero{--f:min(86svh,96vw);position:relative;height:100svh;min-height:560px;overflow:hidden;background:radial-gradient(60vw 70vh at 30% 42%,#a9aaab,#7b7c7e 55%,#515254)}
+.hero h1 img{position:absolute;left:4vw;width:92vw;bottom:calc(var(--f)*.925 - 5.1vw)}
+.hero h1 .apilado{display:none}
+.hero>img{position:absolute;bottom:0;left:50%;height:var(--f);width:var(--f);max-width:none;transform:translateX(-49.5%)}
+.hero div{position:absolute;left:var(--g);bottom:44px;width:min(25vw,310px)}
+.hero div p{font-size:clamp(18px,1.6vw,22px);line-height:1.35}
+.boton{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border:1px solid currentColor;border-radius:99px;text-decoration:none;margin-top:22px;transition:background .25s,color .25s}
+.boton:hover{background:#fff;color:#0b0b0c;border-color:#fff}
+.film{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.film video{width:100%;height:100%;max-height:112vh;object-fit:cover;object-position:50% 30%;background:#555}
+.film>div{padding:clamp(64px,9vw,140px) var(--g);display:flex;flex-direction:column;justify-content:center;gap:26px}
+.tira{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.tira img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.joya{background:#c4c0bb;color:#121212;transition:background .6s,color .6s}
+.joya.plata{background:#29292b;color:#f4f4f3}
+.joya header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:28px 48px;padding:clamp(64px,8vw,120px) var(--g) clamp(32px,4vw,56px)}
+.joya header p{margin-top:20px}
+.metal{display:flex;border:1px solid currentColor;border-radius:99px;padding:4px}
+.metal button{font:inherit;color:inherit;background:none;border:0;border-radius:99px;min-height:44px;padding:0 24px;cursor:pointer}
+.metal [aria-pressed=true]{background:#121212;color:#fff}.plata .metal [aria-pressed=true]{background:#f4f4f3;color:#121212}
+.piezas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.piezas[hidden]{display:none}
+.piezas>*{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.trio>div{display:flex;flex-direction:column;justify-content:center;gap:20px;padding:40px clamp(20px,3.2vw,56px)}.trio h2{font-size:clamp(36px,4vw,60px)}
+.trio video,.trio img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}.marca>div{padding-left:var(--g)}
+footer{background:#f4f4f3;color:#121212;padding:clamp(64px,8vw,120px) var(--g) 36px}
+footer .logo{width:100%;filter:invert(1);margin-bottom:clamp(40px,5vw,72px)}
+footer>div{display:grid;grid-template-columns:1.3fr 1fr auto;gap:40px;align-items:start}
+footer b{display:block;font-weight:500}footer .boton{margin:0 0 12px}footer .boton:hover{background:#121212;color:#fff;border-color:#121212}
+footer small{display:block;margin-top:56px;font-size:15px}
+footer .links{display:grid;justify-items:start}
+@media(max-width:780px){
+ body{font-size:17px}nav a:nth-child(n+2):nth-child(-n+4){display:none}
+ .hero{--f:min(64svh,128vw)}.hero h1 .largo{display:none}
+ .hero h1 .apilado{display:block;left:9vw;width:82vw;bottom:calc(var(--f)*.925 - 5vw)}
+ .hero::after{content:"";position:absolute;inset:60% 0 0;background:linear-gradient(transparent,rgba(11,11,12,.88) 75%)}
+ .hero div{z-index:1;right:var(--g);width:auto;bottom:28px}.hero div p{font-size:18px}.hero .boton{margin-top:14px}
+ .film{grid-template-columns:1fr}.film video{max-height:none;height:auto;aspect-ratio:9/16}
+ .tira{grid-template-columns:1fr}
+ .piezas,.trio{grid-template-columns:1fr 1fr}.piezas video,.trio>div,.marca img:last-child{grid-column:1/-1}.trio>div{order:-1;padding:64px var(--g) 36px}
+ footer>div{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style><style>
+/* Fondo animado en toda la página: las secciones quedan abiertas y las piezas respiran */
+body{background:#2a2b2d}html.con-fondo body{background:none}html.con-fondo{background:#2a2b2d}
+.con-fondo .hero{background:none}
+.hero>.retrato{position:absolute;bottom:0;left:50%;height:var(--f);width:var(--f);transform:translateX(-49.5%)}
+.hero>img,.hero>.retrato{-webkit-mask:linear-gradient(#000 80%,transparent 99%);mask:linear-gradient(#000 80%,transparent 99%)}
+.pausa{height:92svh}
+.film,.tira,.piezas,.trio{padding-inline:var(--g);gap:clamp(14px,2.2vw,36px)}
+.film video{max-height:92vh;background:none}.film>div{padding:0 0 0 clamp(0px,3vw,56px)}
+.tira{padding-bottom:clamp(40px,6vw,96px)}
+.joya,.joya.plata{background:none;color:#f4f4f3}
+.metal [aria-pressed=true],.plata .metal [aria-pressed=true]{background:#f4f4f3;color:#121212}
+.trio>div,.marca>div{padding:0 clamp(0px,1.6vw,28px) 0 0}.trio video+div{padding-inline:clamp(0px,1.6vw,28px)}
+footer{background:none;color:#f4f4f3;margin-top:40svh}footer .logo{filter:none}footer .boton:hover{background:#fff;color:#121212;border-color:#fff}
+@media(max-width:780px){
+ .con-fondo .hero::after{background:linear-gradient(transparent,rgba(11,11,12,.62) 45%,rgba(11,11,12,.55) 70%,transparent)}
+ .pausa{height:78svh}.film>div,.trio>div,.marca>div,.trio video+div{padding:0 0 20px}.film>div{padding:20px 0 0}
+}
+</style></head><body>
+<nav aria-label="Principal"><a href="#inicio" aria-label="Ann Machine, inicio"><img src="img/estrella.svg" alt="" width="26" height="30"></a><a href="#film">Film</a><a href="#joya">Joya</a><a href="#marca">Marca</a><a href="https://andrea189.github.io/">Portafolio</a></nav>
+<main>
+<section class="hero" id="inicio"><h1><img class="largo" src="img/logo.svg" alt="Ann Machine"><img class="apilado" src="img/logo2.svg" alt="Ann Machine"></h1>
+<img src="img/retrato.webp" alt="Retrato en blanco y negro de Ann Machine, personaje cyborg con una joya en forma de estrella en el pecho" width="1500" height="1500">
+<div><p>Una estrella dibujada a mano que se volvió joya, personaje y marca.</p><a class="boton" href="#film">Ver el film</a></div></section>
+<div class="pausa" data-s="18.5" data-p="CYBORG" aria-hidden="true"></div>
+<section class="film" id="film" data-s="18.5"><video src="video/am_film.mp4" poster="img/am_film.webp" width="720" height="1280" muted loop playsinline preload="none" aria-label="Film editorial en blanco y negro: Ann Machine camina, gira y toca la joya de su pecho"></video>
+<div><h2>Mitad retrato, mitad máquina</h2><p>Ann Machine es un personaje cyborg femenino de 1,60 m, piel marcada por circuitos finos y armadura de metal. Quise que posara como en una sesión de moda: camina hacia la cámara, se da vuelta y lleva la mano a la estrella.</p><p>Es un film corto en blanco y negro, con el logotipo apareciendo detrás de ella.</p></div></section>
+<div class="pausa" data-s="14.1" data-p="ESTÉTICA" aria-hidden="true"></div>
+<div class="tira" data-s="14.1"><img src="img/diamante.webp" alt="Detalle del diamante y las cuatro garras que lo sostienen" loading="lazy"><img src="img/grabado.webp" alt="Detalle del nombre Ann Machine grabado en un brazo de la estrella" loading="lazy"></div>
+<section class="joya" id="joya" data-s="14.1"><header><div><h2>La joya que lleva en el pecho</h2><p>La estrella del logotipo en volumen, con un diamante al centro y el nombre grabado en uno de sus brazos.</p></div>
+<div class="metal" role="group" aria-label="Elegir el metal"><button id="b-negra" aria-pressed="true" data-m="negra">Negra</button><button id="b-plata" aria-pressed="false" data-m="plata">Plata</button></div></header>
+<div class="piezas" data-p="negra"><video src="video/am_giro.mp4" poster="img/am_giro.webp" width="720" height="900" muted loop playsinline preload="none" aria-label="Joya negra girando en 360 grados"></video><img src="img/negra_marfil.webp" alt="Joya negra sobre cojín marfil" loading="lazy"><img src="img/negra_negro.webp" alt="Joya negra sobre cojín negro" loading="lazy"></div>
+<div class="piezas" data-p="plata" hidden><video src="video/am_giro_plata.mp4" poster="img/am_giro_plata.webp" width="720" height="900" muted loop playsinline preload="none" aria-label="Joya plateada girando en 360 grados"></video><img src="img/plata_marfil.webp" alt="Joya plateada sobre cojín marfil" loading="lazy"><img src="img/plata_negro.webp" alt="Joya plateada sobre cojín negro" loading="lazy"></div></section>
+<div class="pausa" data-s="10.8" data-p="VIDA" aria-hidden="true"></div>
+<section class="trio" data-s="10.8"><video src="video/am_joya.mp4" poster="img/am_joya.webp" width="720" height="1280" muted loop playsinline preload="none" aria-label="La joya negra emerge de la escarcha"></video><div><h2>Nace de la escarcha</h2><p>En su video, la estrella aparece cubierta de hielo y se va limpiando hasta quedar negra y brillante.</p></div><img src="img/noche.webp" alt="Joya negra iluminada sobre fondo oscuro" loading="lazy"></section>
+<div class="pausa" data-s="23.5" data-p="MINIMAL" aria-hidden="true"></div>
+<section class="trio marca" id="marca" data-s="23.5"><div><h2>La marca se mueve</h2><p>Un logotipo de línea fina y una estrella irregular, llevados a objetos y a gotas que se separan y se vuelven a unir.</p></div><video src="video/am_marca.mp4" poster="img/am_marca.webp" width="720" height="900" muted loop playsinline preload="none" aria-label="Animación de identidad de Ann Machine"></video><video src="video/am_lava.mp4" poster="img/am_lava.webp" width="720" height="900" muted loop playsinline preload="none" aria-label="La estrella se separa en gotas y se vuelve a unir"></video><img src="img/correa.webp" alt="Correa con hebilla metálica y el nombre Ann Machine" loading="lazy"><img src="img/etiqueta.webp" alt="Etiqueta colgante translúcida con la estrella" loading="lazy"><img src="img/disquete.webp" alt="Disquete metálico Ann Machine, SCL 2027" loading="lazy"></section>
+</main>
+<footer id="contacto" data-s="30"><img class="logo" src="img/logo.svg" alt="Ann Machine"><div><p><b>Un proyecto de Andrea Paz Aguirre Muga</b>Concepto, identidad y dirección de arte.</p><p><b>Herramientas</b>Imagen y video con IA, 3D y composición.</p>
+<div class="links"><a class="boton" href="https://wa.me/56989998337?text=Hola%20Andrea%2C%20vi%20Ann%20Machine%20y%20quiero%20conversar%20contigo" target="_blank" rel="noopener">Escríbeme por WhatsApp</a><a class="boton" href="https://andrea189.github.io/">Volver al portafolio</a></div></div><small>© 2027 Ann Machine</small></footer>
+<script>{
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const ver=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:on})=>on?v.play().catch(()=>{v.controls=true}):v.pause()),{threshold:.15});
+document.querySelectorAll('video').forEach(v=>{v.muted=true;calm?v.controls=true:ver.observe(v)});
+const joya=document.querySelector('.joya');
+joya.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const m=b.dataset.m;
+joya.classList.toggle('plata',m==='plata');
+joya.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+joya.querySelectorAll('.piezas').forEach(p=>p.hidden=p.dataset.p!==m)}));
+}</script><script src="fondo.js"></script><script src="personaje.js"></script></body></html>
